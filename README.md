@@ -74,5 +74,5 @@ A forma mais simples de fazer isso é utilizando a extensão **Live Server** no 
 
 Feito com ❤️ por Jorge Andrade. Entre em contato!
 
-[!Linkedin Badge](https://www.linkedin.com/in/jorge-andrade-b3a935196)
-[!Github Badge](https://github.com/Rodshott)
+[!Linkedin Page](https://www.linkedin.com/in/jorge-andrade-b3a935196)
+[!Github Page](https://github.com/Rodshott)
