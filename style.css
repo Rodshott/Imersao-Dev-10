@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');/* Estilos Gerais */
+body {
+    font-family: "Pixelify Sans", sans-serif;
+    background-color: #121212;
+    background-color: #121212; /* Cor de fallback caso a imagem não carregue */
+    color: #e0e0e0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 150vh;
+
+    /* Imagem de fundo adicionada */
+    background-image: url('https://img.itch.zone/aW1hZ2UvODYxOTMzLzQ4NDM0MTcuZ2lm/original/S83jYa.gif');
+    background-size: cover; /* Cobre toda a tela */
+    background-position: center; /* Centraliza a imagem */
+    background-attachment: fixed; /* Mantém a imagem fixa durante o scroll */
+}
+
+main {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+/* Cabeçalho e Busca */
+header {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+header h1 {
+    margin: 0 0 15px 0;
+    color: #ffffff;
+    font-size: 3.8em; /* Tamanho do título aumentado */
+}
+
+#input-busca {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #555;
+    background-color: #333;
+    color: #fff;
+    width: 250px;
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+#botao-busca {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+#botao-busca:hover {
+    background-color: #0056b3;
+}
+
+/* Container dos Cards */
+.card-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza os cards na página */
+    gap: 20px; /* Espaço entre os cards */
+    margin-top: 20px;
+}
+
+/* Estilo de cada Card */
+.card {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 8px;
+    display: flex; /* Alinha imagem e conteúdo lado a lado */
+    width: 100%;
+    max-width: 950px; /* Largura máxima do card aumentada */
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #007bff;
+}
+
+.card-image {
+    width: 200px; /* Aumenta a largura da imagem para acompanhar o card */
+    flex-shrink: 0;
+    object-fit: cover; /* Garante que a imagem preencha o espaço, estilo capa */
+}
+
+.card-content {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-content h2 {
+    margin: 0 0 10px 0;
+    color: #fff;
+}
+
+.card-content p {
+    margin: 0 0 15px 0;
+    flex-grow: 1; /* Faz a descrição ocupar o espaço disponível */
+    line-height: 1.5;
+    font-size: 1.1em; /* Tamanho da fonte da descrição aumentado */
+}
+
+.card-info {
+    font-size: 0.9em;
+    color: #aaa;
+    margin-bottom: 15px;
+}
+.card-buttons {
+    display: flex;
+    gap: 10px; /* Espaço entre os botões */
+    align-self: flex-start; /* Alinha o container de botões à esquerda */
+    margin-top: auto; /* Empurra os botões para a parte inferior do card-content */
+}
+
+
+.play-button {
+    padding: 10px 15px; /* Mesmo padding do botão de busca */
+    border-radius: 5px;
+    border: none;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;    
+    text-align: center;
+    align-self: flex-start; /* Alinha o botão à esquerda no card */
+    transition: background-color 0.3s;
+}
+
+.play-button:hover {
+    background-color: #218838;
+}
+
+.card-buttons {
+    display: flex;
+    gap: 10px; /* Espaço entre os botões */
+    align-self: flex-start; /* Alinha o container de botões à esquerda */
+    margin-top: auto; /* Empurra os botões para a parte inferior do card-content */
+}
+
+.info-button {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: #007bff; /* Cor azul, similar ao botão de busca */
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s;
+}
+
+.info-button:hover {
+    background-color: #0056b3; /* Cor mais escura no hover */
+}
+
+/* Rodapé */
+.footer {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: #aaa;
+    padding: 20px 20px 30px; /* Aumentado o padding inferior */
+    text-align: center;
+    border-top: 1px solid #333;
+    font-size: 0.9em;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.footer-links a {
+    /* Estilo de botão para os links do rodapé */
+    background-color: #333;
+    color: #fff;
+    padding: 6px 12px; /* Altura dos botões diminuída */
+    border-radius: 5px;
+    text-decoration: none;
+    border: 1px solid #555;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.footer-links a:hover {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+/* Modal do Jogo */
+.modal {
+    display: none; /* Escondido por padrão */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0; 
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    align-items: center; 
+    justify-content: center;
+}
+
+.modal-content {
+    position: relative;
+    width: 95%;
+    height: 95%;
+}
+
+.close-button {
+    position: absolute;
+    top: -30px;
+    right: 0;
+    color: #fff;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#game-frame {
+    width: 100%;
+    height: 100%;
+    border: 2px solid #333;
+}

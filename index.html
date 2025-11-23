@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Retro game Info&Play Station</title>
+    <style>
+        header, .footer {
+            /* Define uma cor de fundo preta com 50% de opacidade */
+            background-color: rgba(0, 0, 0, 0.7);
+            /* Adiciona um pouco de preenchimento para um visual melhor */
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Retro game Info&Play Base</h1>
+        <div>
+            <input type="text" id="input-busca" placeholder="Digite o nome de um jogo">
+             <button id="botao-busca" onclick="iniciarbusca()">Buscar</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Os resultados da busca, formatados como <article>, devem ser inseridos aqui -->
+        <section class="card-container">
+            <!-- Os cards serão inseridos aqui pelo script.js -->
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-location">
+            Brasil
+        </div>
+        <ul class="footer-links">
+            <li>
+                <a href="https://github.com/Rodshott">github</a>
+            </li>
+            <li>
+                <a href="https://cursos.alura.com.br/dashboard">Alura</a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/jorge-andrade-b3a935196">Linkedin</a>
+            </li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

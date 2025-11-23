@@ -1,0 +1,92 @@
+[
+  {
+    "nome": "Pac-Man",
+    "descricao": "O icônico 'Come-Come'. Navegue por um labirinto devorando todos os pontos enquanto foge de quatro fantasmas coloridos: Blinky, Pinky, Inky e Clyde. Pegue uma pílula de poder para virar o jogo e caçar os fantasmas por tempo limitado. Um clássico absoluto da cultura pop.",
+    "ano_lancamento": "1980",
+    "plataforma": "Arcade",
+    "imagem": "https://silverballmuseum.com/wp-content/uploads/2016/06/pac-man.jpg",
+    "link_jogar": "https://freepacman.org/",
+    "link_saiba_mais": "https://pt.wikipedia.org/wiki/Pac-Man"
+  },
+  {
+    "nome": "Pong",
+    "descricao": "O jogo que deu início a tudo. Considerado o primeiro videogame comercialmente bem-sucedido, Pong é uma simulação minimalista de tênis de mesa. Dois jogadores controlam paletas verticais para rebater um ponto quadrado, em uma disputa simples, viciante e icônica.",
+    "ano_lancamento": "1972",
+    "plataforma": "Arcade",
+    "imagem": "https://play-lh.googleusercontent.com/vhjzoJecKcbR3AYyAs62pTyd6TPi_tWeAHTkYgth-m2gZNEf0b0U6CJ0GNijtqGTNw=w526-h296-rw",
+    "link_jogar": "https://www.pong-2.com/",
+    "link_saiba_mais": "https://pt.wikipedia.org/wiki/Pong"
+  },
+  {
+    "nome": "Space Invaders",
+    "descricao": "Um verdadeiro ícone da cultura pop e um dos jogos de tiro mais influentes da história. Sua missão é defender a Terra de ondas intermináveis de alienígenas que marcham implacavelmente em sua direção, acelerando a cada linha destruída. Mova seu canhão, use as barreiras para se proteger e atire sem parar.",
+    "ano_lancamento": "1978",
+    "plataforma": "Arcade",
+    "imagem": "https://m.media-amazon.com/images/I/91xP3thEntL.jpg",
+    "link_jogar": "https://www.freeinvaders.org/",
+    "link_saiba_mais": "https://pt.wikipedia.org/wiki/Space_Invaders"
+  },
+  {
+    "nome": "Asteroids",
+    "descricao": "Pilote uma nave espacial em um perigoso campo de asteroides. Seu objetivo é atirar e destruir os asteroides e discos voadores sem ser atingido. As rochas maiores se quebram em pedaços menores, aumentando o desafio. Um clássico vetorial que exige precisão e reflexos rápidos.",
+    "ano_lancamento": "1979",
+    "plataforma": "Arcade",
+    "imagem": "https://nubeowatches.com/cdn/shop/articles/asteroids-game-main_af153a4d-dc2d-412a-8acd-11587851facb.jpg?v=1753264508&width=480",
+    "link_jogar": "https://freeasteroids.org/",
+    "link_saiba_mais": "https://pt.wikipedia.org/wiki/Asteroids"
+  },
+  {
+    "nome": "Donkey Kong",
+    "descricao": "Suba escadas e salte sobre barris para resgatar a donzela em perigo, Pauline, do gorila gigante Donkey Kong. Este jogo não só introduziu o gorila titular, mas também o herói que mais tarde seria conhecido como Mario. Um marco na história dos jogos de plataforma.",
+    "ano_lancamento": "1981",
+    "plataforma": "Arcade",
+    "imagem": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/store/software/switch/70010000010531/49ce91dd05f7ba0fed95329a4f7436380d04e3f61b3b15078722872674d3020e",
+    "link_jogar": "https://www.freekong.org/",
+    "link_saiba_mais": "https://pt.wikipedia.org/wiki/Donkey_Kong_(jogo_eletr%C3%B4nico)"
+  },
+  {
+    "nome": "Frogger",
+    "descricao": "Ajude um sapo a atravessar uma estrada movimentada e um rio perigoso para chegar em segurança à sua casa. Desvie de carros, caminhões e salte sobre troncos e tartarugas para evitar ser esmagado ou afogado. Um teste de tempo e estratégia que se tornou um clássico.",
+    "ano_lancamento": "1981",
+    "plataforma": "Arcade",
+    "imagem": "https://worldofspectrum.org/scr2gif?size=5&file=pub/sinclair/screens/load/f/scr/Frogger_7.scr",
+    "link_jogar": "https://happyhopper.org",
+    "link_saiba_mais": "https://pt.wikipedia.org/wiki/Frogger"
+  },
+  {
+    "nome": "Galaga",
+    "descricao": "A sequência aprimorada de Galaxian. Controle sua nave e enfrente formações de inimigos insetoides. Os alienígenas podem mergulhar para atacar e tentar capturar sua nave com um raio trator, oferecendo um desafio dinâmico e viciante.",
+    "ano_lancamento": "1981",
+    "plataforma": "Arcade",
+    "imagem": "https://lh3.googleusercontent.com/ehFOuKPO0iEjw-lwS87LsvYTtwWt4-2wMMyxPeflYHlEgtzolgkmXj2RwYgeNgSy4lBTwyuflbs2KGq4AQ0Vn4Ql=s1280-w1280-h800",
+    "link_jogar": "https://freegalaga.com",
+    "link_saiba_mais": "https://pt.wikipedia.org/wiki/Galaga"
+  },
+  {
+    "nome": "Q*bert",
+    "descricao": "Controle a criatura laranja Q*bert e pule em todos os cubos de uma pirâmide para mudar sua cor. Desvie de inimigos como Coily, a cobra, e outros personagens perigosos. Um jogo de quebra-cabeça isométrico único e desafiador.",
+    "ano_lancamento": "1982",
+    "plataforma": "Arcade",
+    "imagem": "https://o.qoo-img.com/ggpht/axA6qHEwZ3Fz-b6rvQqtVlvfUZ6mGFINtY1cwWQYyKm8KRiI_1xWQNeE9MbZcAulbxA",
+    "link_jogar": "https://freeqbert.org",
+    "link_saiba_mais": "https://pt.wikipedia.org/wiki/Q*bert"
+  },
+  {
+    "nome": "Ultimate Flash Sonic",
+    "descricao": "Uma popular versão em Flash do clássico da SEGA. Corra em alta velocidade, colete anéis e derrote os robôs do Dr. Robotnik. Jogue com Sonic, Tails, Knuckles ou Cream em fases inspiradas nos jogos originais de Mega Drive.",
+    "ano_lancamento": "2004",
+    "plataforma": "Browser (Flash)",
+    "imagem": "https://static-cdn.jtvnw.net/ttv-boxart/859599451_IGDB-272x380.jpg",
+    "link_jogar": "https://freesonic.org",
+    "link_saiba_mais": "https://pt.wikipedia.org/wiki/Sonic_the_Hedgehog_(s%C3%A9rie_de_jogos)"
+  },
+  {
+    "nome": "Flappy Bird",
+    "descricao": "O fenômeno mobile que desafiou o mundo. Toque na tela para fazer o pássaro bater as asas e passar por uma série de canos verdes. Com controles simples e dificuldade extrema, este jogo testa sua paciência e timing ao máximo.",
+    "ano_lancamento": "2013",
+    "plataforma": "Mobile",
+    "imagem": "https://cdn.neowin.com/news/images/uploaded/2025/04/1746001654_flappy_bird_android_epic_games_store_full.jpg",
+    "link_jogar": "https://flappybird.io/",
+    "link_saiba_mais": "https://pt.wikipedia.org/wiki/Flappy_Bird"
+  }
+]
